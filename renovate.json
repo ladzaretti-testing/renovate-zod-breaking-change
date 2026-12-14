@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "enabledManagers": ["npm"],
+  "automerge": false,
+  "packageRules": [
+    {
+      "description": "Keep the fixture upgrade reproducible: Zod 3 to Zod 4.0.15",
+      "matchPackageNames": ["zod"],
+      "allowedVersions": "<=4.0.15"
+    }
+  ]
+}
