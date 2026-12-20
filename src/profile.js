@@ -1,4 +1,4 @@
-import z from 'zod';
+import * as z from 'zod';
 
 const profileSchema = z.object({
   name: z.string().min(1, 'Name is required'),
