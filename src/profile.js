@@ -1,4 +1,4 @@
-import { z } from 'zod';
+import { z } from 'zod/dist';
 
 const profileSchema = z.object({
   name: z.string().min(1, 'Name is required'),
