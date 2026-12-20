@@ -14,7 +14,7 @@ export function validateProfile(input) {
 
   return {
     ok: false,
-    errors: result.error.errors.map((error) => ({
+    errors: result.error.issues.map((error) => ({
       field: error.path.join('.'),
       message: error.message,
     })),
